@@ -1,0 +1,1 @@
+{"description":"Sum up 3 December's world news in one image (make.fun news-image-20261203)","name":"makefun-news-image-20261203","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
